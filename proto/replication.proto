@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+package replication;
+
+option go_package = "main/proto/replicationpb;replicationpb";
+
+service ReplicationService {
+  rpc ReplicatePut (ReplicatePutRequest) returns (ReplicatePutResponse);
+}
+
+message ReplicatePutRequest {
+  string key = 1;
+  bytes value_json = 2;
+}
+
+message ReplicatePutResponse {
+  bool ok = 1;
+  string error = 2;
+}

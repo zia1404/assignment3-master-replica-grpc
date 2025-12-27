@@ -1,0 +1,8 @@
+{
+  "node_id": "replica2",
+  "role": "replica",
+  "http_addr": "0.0.0.0:8082",
+  "grpc_addr": "0.0.0.0:9092",
+  "master_grpc_addr": "0.0.0.0:9090",
+  "store_file": "store_replica2.json"
+}

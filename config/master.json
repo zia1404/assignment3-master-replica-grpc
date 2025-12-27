@@ -1,0 +1,11 @@
+{
+  "node_id": "master",
+  "role": "master",
+  "http_addr": "0.0.0.0:8080",
+  "grpc_addr": "0.0.0.0:9090",
+  "replicas": [
+    { "node_id": "replica1", "grpc_addr": "0.0.0.0:9091" },
+    { "node_id": "replica2", "grpc_addr": "0.0.0.0:9092" }
+  ],
+  "store_file": "store_master.json"
+}
